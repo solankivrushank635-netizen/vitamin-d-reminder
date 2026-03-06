@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Vitamin D Reminder</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{
+font-family: Arial;
+text-align:center;
+padding:40px;
+background:#f4f6fb;
+}
+h1{
+color:#1b3a8a;
+}
+button{
+display:block;
+width:250px;
+margin:20px auto;
+padding:15px;
+font-size:16px;
+border:none;
+border-radius:8px;
+background:#2b6df3;
+color:white;
+cursor:pointer;
+}
+button:hover{
+background:#1749b5;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Vitamin D3 Reminder</h1>
+<p>Select your dose reminder</p>
+
+<button onclick="weekly()">Weekly Reminder</button>
+<button onclick="monthly()">Monthly Reminder</button>
+
+<script>
+function weekly(){
+window.location.href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Take+Vitamin+D3+Softgel&details=Weekly+Vitamin+D3+Dose&recur=RRULE:FREQ=WEEKLY";
+}
+
+function monthly(){
+window.location.href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Take+Vitamin+D3+Softgel&details=Monthly+Vitamin+D3+Dose&recur=RRULE:FREQ=MONTHLY";
+}
+</script>
+
+</body>
+</html>
